@@ -1,13 +1,25 @@
-# My First Repository
+# GDG on Campus CIC · Data Science & AI Track
 
-## About
-This is my first GitHub repository. It contains a simple web page built using HTML and CSS.
+Hi, I'm **<your name>**, a <year / major> student at the Canadian International College.
+This repository holds my work from the GDG on Campus CIC Data Science & AI track (2026–27):
+from Python basics to data analysis, machine learning, deep learning and LLM apps.
 
-## Files
-- `about.html`: The main HTML page.
-- `about.css`: The stylesheet used to design the page.
+## What's inside
 
-## Technologies Used
-- HTML
-- CSS
+| Folder | What it holds |
+|---|---|
+| [`assignments/`](assignments/) | One folder per weekly assignment (A01, A02, …) |
+| [`labs/`](labs/) | Practice lab notebooks |
+| [`projects/`](projects/) | The three lab projects: data analysis, machine learning, document Q&A |
+| [`graduation-project/`](graduation-project/) | My team's final project |
 
+## Progress
+
+| # | Work | Topic | Status |
+|---|---|---|---|
+| A01 | First Steps in Python | variables, types, input/output | ✅ |
+| A02 | Control Flow and Lists | if, loops, lists | ✅ |
+| A03 | Functions, Dictionaries, Strings | functions, dicts, text cleaning | ✅ |
+| A04 | Weather Analyst | NumPy and pandas | ⏳ |
+
+*Tools: Python, NumPy, pandas, Google Colab, Git & GitHub.*
